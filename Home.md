@@ -19,7 +19,7 @@ keyboard, trackball and touch. No PC and no browser needed.
 
 ## Pages
 
-- [[Installation]] – build and write it into a T-Boot slot
+- [[Installation]] – from the T-Boot catalog, SD card or source
 - [[First steps|First-Steps]] – start screen, controls, connecting a phone
 - [[Uplink]] – choosing the network t-router connects to
 - [[My WiFi|My-WiFi]] – name, password, QR code, router address

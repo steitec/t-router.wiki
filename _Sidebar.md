@@ -13,4 +13,4 @@
 - [[Development]]
 - [[Changelog]]
 
-[Repository](https://github.com/steitec/t-router) · [T-Boot](https://github.com/steitec/t-boot)
+[Repository](https://github.com/steitec/t-router) · [Releases](https://github.com/steitec/t-router/releases) · [T-Boot](https://github.com/steitec/t-boot)

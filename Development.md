@@ -16,6 +16,8 @@ cmake -S test/host -B build-host && cmake --build build-host && ctest --test-dir
 | `components/router_logic/` | logic without hardware (host tests) |
 | `components/router_tables/` | fixed IPs, port forwards |
 | `components/dhcpserver/` | DHCP server with fixed IPs |
+| `components/vpn/` | VPN: states, tunnel, registration, login pages |
+| `components/esp_wireguard/` | WireGuard for lwIP |
 | `components/settings/` | everything stored in NVS |
 | `components/crash_log/` | reason of the last crash |
 | `components/tdeck_hw/` | display, keyboard, trackball, touch, sleep |

@@ -9,9 +9,17 @@ a click wakes it. If that does not help, press reset.
 
 **"wrong password?" although it is right.** A weak signal can look the same. Move closer and try again.
 
-**Connected, but no internet.** Look at the start screen: the uplink needs an address in green. Many hotel and guest
-networks want a login on a web page first. Open any `http://` page on the connected phone; the login then counts for
-t-router and all devices behind it. Whether this works depends on the network.
+**Connected, but no internet.** Look at the start screen. The uplink needs an address in green. If the VPN line is amber, the kill
+switch blocks the internet until the VPN is connected, see [[VPN]].
+
+**"WiFi login needed".** The network wants a login on a web page: **VPN** → **WiFi login**.
+
+**The VPN is unreachable.** The network may block it. t-router tries several ports and keeps trying. Your devices stay blocked until
+you switch the VPN or the kill switch off.
+
+**My devices show another country or address.** That is the VPN.
+
+**`warp=off` although t-router says "VPN on".** The phone is in another network, often mobile data. Check its WiFi settings.
 
 **The device did not get its fixed IP.** Disconnect and reconnect its WiFi.
 

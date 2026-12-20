@@ -14,10 +14,11 @@
 |---|---|
 | **UPLINK** | network t-router is connected to, its address there and the signal. Problems are shown in yellow or red |
 | **MY WIFI** | your own network, address of the router, number of devices, channel |
-| **TRAFFIC** | current speed down and up, and the total since the start |
+| **VPN** | state of the [[VPN]]; choose it for the settings |
+| arrows | current speed down and up |
 | top right | WiFi symbol (✗ without uplink), time, battery level or a flash while charging |
 
-Every section has its own color: uplink blue, WiFi teal, devices violet, ports amber, more green.
+Every section has its own color: uplink blue, WiFi teal, devices violet, ports amber, more green, VPN pink.
 
 ## Controls
 

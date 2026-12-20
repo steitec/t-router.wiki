@@ -4,6 +4,7 @@
 - [[Installation]]
 - [[First steps|First-Steps]]
 - [[Uplink]]
+- [[VPN]]
 - [[My WiFi|My-WiFi]]
 - [[Devices and fixed IPs|Devices-and-Fixed-IPs]]
 - [[Port forwards|Port-Forwards]]

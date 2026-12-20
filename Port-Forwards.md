@@ -22,6 +22,7 @@ Choose the forward in the list and confirm.
 
 ## Good to know
 
+- With the [[VPN]] on, forwards are reachable only from the uplink's own network.
 - 32 forwards, TCP and UDP count separately.
 - If the uplink gives t-router a new address, the forwards keep working at the new one.
 - To be reachable **from the internet**, the router in front of t-router needs a forward as well.
